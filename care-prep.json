@@ -1,0 +1,73 @@
+{
+  "attribution": "HarnessRouter Care Prep benchmark, published 2026-08-10. Aggregate measures under CC BY 4.0.",
+  "source": "https://harnessrouter.ai/benchmarks",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "limits": "One task with synthetic data. A pass is an automated grounding result. Total spend per attempt and human acceptance are unknown.",
+  "changes": "Paired the published cost and execution tables by model and harness. Wrote a missing grounding rate as null. The accompanying script recalculates credit ratios and two-sided pass eligibility.",
+  "measurements": [
+    {
+      "model": "gpt-5.2",
+      "harness": "Codex",
+      "credits": "0.72",
+      "attempts": 5,
+      "execution_percent": 100,
+      "grounding_percent_of_completions": 0
+    },
+    {
+      "model": "gpt-5.2",
+      "harness": "Hermes",
+      "credits": "0.47",
+      "attempts": 5,
+      "execution_percent": 100,
+      "grounding_percent_of_completions": 0
+    },
+    {
+      "model": "gpt-5.5",
+      "harness": "Codex",
+      "credits": "59.7",
+      "attempts": 5,
+      "execution_percent": 100,
+      "grounding_percent_of_completions": 20
+    },
+    {
+      "model": "gpt-5.5",
+      "harness": "Hermes",
+      "credits": "40.7",
+      "attempts": 5,
+      "execution_percent": 100,
+      "grounding_percent_of_completions": 0
+    },
+    {
+      "model": "claude-opus-4.8",
+      "harness": "Claude Code",
+      "credits": "223",
+      "attempts": 5,
+      "execution_percent": 60,
+      "grounding_percent_of_completions": 33
+    },
+    {
+      "model": "claude-opus-4.8",
+      "harness": "Hermes",
+      "credits": "150",
+      "attempts": 5,
+      "execution_percent": 60,
+      "grounding_percent_of_completions": 0
+    },
+    {
+      "model": "claude-sonnet-4.6",
+      "harness": "Claude Code",
+      "credits": "83.5",
+      "attempts": 5,
+      "execution_percent": 60,
+      "grounding_percent_of_completions": 67
+    },
+    {
+      "model": "claude-sonnet-4.6",
+      "harness": "Hermes",
+      "credits": "39.6",
+      "attempts": 5,
+      "execution_percent": 0,
+      "grounding_percent_of_completions": null
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://code.claude.com/docs/en/plugins/measure.md",
+    "observed_at": "2026-12-20T06:38:10.810684+00:00",
+    "sha256_at_capture": "60dfd4d611c8f8e8e0529f1aa6233022ec34d660a5ce1cb577510f623531ed4a"
+  },
+  {
+    "url": "https://harnessrouter.ai/pricing",
+    "observed_at": "2026-12-20T06:38:10.883601+00:00",
+    "sha256_at_capture": "efa54e2bfd13b17e2efc326c6a7e6afa451e4f8429c069a7202a6b4c5b1291e4"
+  },
+  {
+    "url": "https://harnessrouter.ai/benchmarks",
+    "observed_at": "2026-12-20T06:38:10.976601+00:00",
+    "sha256_at_capture": "a8f3996a2f9faed78934f44cbd1ce605c127c64388291bb3a9a193a02aba3b39"
+  },
+  {
+    "url": "https://harnessrouter.ai/benchmarks/care-prep/care-prep-benchmark-results.png",
+    "observed_at": "2026-12-20T06:38:11.014318+00:00",
+    "sha256_at_capture": "96ff7ba3d81210bff16fb31903bdd6ca837c2cfdbf1a0086a3b62c5998df8a7a"
+  },
+  {
+    "url": "https://harnessrouter.ai/benchmarks/quality/grounding-evaluation.png",
+    "observed_at": "2026-12-20T06:38:10.970206+00:00",
+    "sha256_at_capture": "ba5c58060a7e3c49981f598a34d9616afa3d1403b9572b94e7e2c647288a4221"
+  },
+  {
+    "url": "https://learn.microsoft.com/en-us/plugins/agent-builder-submit-to-org-catalog",
+    "observed_at": "2026-12-20T06:39:21.977918+00:00",
+    "sha256_at_capture": "5a56b480ecf7dff6e9a40b5a64b431ed8e198dad81f014305b990a3d581585f4"
+  },
+  {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/register-and-manage-marketplace-agents",
+    "observed_at": "2026-12-20T06:39:22.213858+00:00",
+    "sha256_at_capture": "63735d1583915e138d4dbb1d2e765aba0591c1fef37f704f088d145c3e7f596e"
+  },
+  {
+    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/agent-gallery",
+    "observed_at": "2026-12-20T06:39:22.142142+00:00",
+    "sha256_at_capture": "257448aac06f2e2f5b291b8d25f26052e0a1f8581d0b855ad4554519fdf3c102"
+  },
+  {
+    "url": "https://docs.cloud.google.com/iam/docs/roles-permissions/consumerprocurement",
+    "observed_at": "2026-12-20T06:39:22.377542+00:00",
+    "sha256_at_capture": "f95e775876d0ae0d978ac0eb66c484a236ba7de70b6e3f485f1dbcb99648666a"
+  },
+  {
+    "url": "https://docs.cloud.google.com/marketplace/docs/access-control",
+    "observed_at": "2026-12-20T06:39:22.240312+00:00",
+    "sha256_at_capture": "8f9f3e15bc42024b2fc47dfb4b7198370a5c98ce3e0f7c6c333686017f3fe382"
+  },
+  {
+    "url": "https://docs.openclaw.ai/channels/discord/access-control.md",
+    "observed_at": "2026-12-20T06:38:38.456585+00:00",
+    "sha256_at_capture": "5eefcd923601711b2487e3d945414d6747c29cb697320366f9f12c133140ba37"
+  },
+  {
+    "url": "https://docs.openclaw.ai/channels/pairing.md",
+    "observed_at": "2026-12-20T06:38:38.335471+00:00",
+    "sha256_at_capture": "29e770136f68b3a29c87e3c1ee3ac4601b0753a05232571fb4f1303f531bffbe"
+  },
+  {
+    "url": "https://docs.openclaw.ai/channels/discord/rich-messages.md",
+    "observed_at": "2026-12-20T06:38:38.630893+00:00",
+    "sha256_at_capture": "179cb3f4ec7c7c59141413a7c9b39b032982496c7e93bc407eb1dfe57747ccdd"
+  },
+  {
+    "url": "https://docs.openclaw.ai/tools/exec-approvals.md",
+    "observed_at": "2026-12-20T06:38:38.333358+00:00",
+    "sha256_at_capture": "345074f28ae98f50071c65496a6320c77bd9a82e08fff96797f3024d31ff8228"
+  },
+  {
+    "url": "https://docs.openclaw.ai/channels/telegram/rich-messages.md",
+    "observed_at": "2026-12-20T06:38:38.801440+00:00",
+    "sha256_at_capture": "8682178a61939897fa41de3ef9dbab311547ddcdaea8959c2c40a29b96499ddc"
+  },
+  {
+    "url": "https://docs.z.ai/devpack/mcp/search-mcp-server.md",
+    "observed_at": "2026-12-20T06:38:38.484850+00:00",
+    "sha256_at_capture": "968c5d728c95e9648346a1e7c4ce4e3da51f7ebe8d38e9933ddbb85cea254503"
+  },
+  {
+    "url": "https://baltor.ai/pricing",
+    "observed_at": "2026-12-20T06:38:53.364341+00:00",
+    "sha256_at_capture": "6ea1c2895b060d0428871c26f7b701d0ef325fac5854dbe23a6dc93f1ed82d5d"
+  },
+  {
+    "url": "https://baltor.ai/terms",
+    "observed_at": "2026-12-20T06:38:53.401520+00:00",
+    "sha256_at_capture": "9e9d1b59488c98d732dcfadbcf6e9efc43f47815132c2c827ddfd24350cc0532"
+  },
+  {
+    "url": "https://baltor.ai/security",
+    "observed_at": "2026-12-20T06:38:53.393971+00:00",
+    "sha256_at_capture": "b8ac92591430edf0fc88ba9e2d63b343aa4b9064a1cabdca1533e7b0ee06f4e1"
+  },
+  {
+    "url": "https://baltor.ai/docs/usage",
+    "observed_at": "2026-12-20T06:38:53.369853+00:00",
+    "sha256_at_capture": "d9049b945a56e87bc0d65c4fa0c2d46424f6b9f73f7406d3c28b231164074ead"
+  },
+  {
+    "url": "https://www.smithery.ai/future",
+    "observed_at": "2026-12-20T06:38:53.646052+00:00",
+    "sha256_at_capture": "1fbfa0be1a2acc8c052035ac3ee2570cc344f1d889627d650caf2c502f436337"
+  },
+  {
+    "url": "https://www.smithery.ai/servers/notion",
+    "observed_at": "2026-12-20T06:38:53.660885+00:00",
+    "sha256_at_capture": "6101db8994108b475f813cdc128d0fe967a85a19a314614dd73361ee5a690350"
+  },
+  {
+    "url": "https://developers.notion.com/guides/mcp/notion-skills.md",
+    "observed_at": "2026-12-20T06:38:53.678442+00:00",
+    "sha256_at_capture": "8517d20d9c84f7a699de4fe982e62339331d21197db9fe33b49fbf6b5f92b9c0"
+  },
+  {
+    "url": "https://developers.notion.com/reference/agent-skills/get-skill-directory.md",
+    "observed_at": "2026-12-20T06:38:53.732890+00:00",
+    "sha256_at_capture": "c5a9d8aa47665c685d88c25de9e81e8bc9df7abad3a2a354cc6eb81fb140c076"
+  }
+]
